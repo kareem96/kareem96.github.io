@@ -1,3 +1,1 @@
-# Piptray / Kdev Lab authorized digital sellers (IAB app-ads.txt)
-# Replace the placeholder line below with your AdMob Publisher ID (pub-XXXXXXXXXXXXXXXX) and remove the leading '#':
-# google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0
+google.com, pub-4517089620144769, DIRECT, f08c47fec0942fa0
