@@ -69,16 +69,23 @@
       <h2>6. Optional Approximate Location (Nearby Players)</h2>
       <p>In optional online lobbies (Chess, Ludo, Snakes &amp; Ladders), you may choose to enable <strong>Nearby Players</strong>. Piptray requests only <code>ACCESS_COARSE_LOCATION</code> (never fine GPS location and never background location). Coordinates are rounded on your device to 2 decimal places (~1.1 km / ~0.7 miles) before leaving the device, used solely to show approximate city/region presence while you are active in the lobby, and are never permanently stored or sold. You can decline or revoke location permission at any time in Android settings.</p>
 
-      <h2>7. Children's Privacy</h2>
+      <h2>7. Crash Reporting &amp; Runtime Security Diagnostics</h2>
+      <p>To keep Piptray stable and protect fair online play and purchases against tampering, production releases use two diagnostic SDKs:</p>
+      <ul>
+        <li><strong>Firebase Crashlytics (Google LLC):</strong> Collects crash stack traces, non-fatal error logs, device model/OS version, and a Crashlytics Installation UUID to help us diagnose and fix bugs. No gameplay answers or personal account details are sent. See <a href="https://firebase.google.com/support/privacy" rel="noopener noreferrer">Firebase Privacy &amp; Security</a>.</li>
+        <li><strong>Talsec freeRASP (Talsec s.r.o.):</strong> Evaluates on-device runtime security signals (app integrity, hooking/debugger detection, root/emulator checks, unofficial store installation) to prevent cheating and piracy. Aggregated security telemetry and device diagnostics are processed by Talsec solely for fraud prevention and security reporting. See <a href="https://docs.talsec.app/freerasp" rel="noopener noreferrer">Talsec freeRASP Documentation</a>.</li>
+      </ul>
+
+      <h2>8. Children's Privacy</h2>
       <p>Piptray is designed for a general audience and is not directed specifically to children under 13 (or the applicable age of digital consent in your country). We do not knowingly collect personal information from children. If you believe a child has provided personal data to us, please contact us so we can delete it.</p>
 
-      <h2>8. Data Retention &amp; Deletion</h2>
+      <h2>9. Data Retention &amp; Deletion</h2>
       <p>Because Piptray has no user accounts, you can delete all locally stored data at any time by clearing the App's storage in Android Settings or uninstalling the App. To request deletion of an anonymous online leaderboard record associated with your display handle, contact us at <a href="mailto:karimdev96@gmail.com">karimdev96@gmail.com</a>.</p>
 
-      <h2>9. Changes to This Policy</h2>
+      <h2>10. Changes to This Policy</h2>
       <p>We may update this Privacy Policy as we add features or comply with platform requirements. The updated version will always be published at this URL with a revised "Last updated" date.</p>
 
-      <h2>10. Contact</h2>
+      <h2>11. Contact</h2>
       <p>If you have questions about this Privacy Policy, please email <a href="mailto:karimdev96@gmail.com">karimdev96@gmail.com</a>.</p>
     </article>
   </main>
