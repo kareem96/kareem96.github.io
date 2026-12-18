@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kdev Lab — Mobile Apps &amp; Games</title>
+  <style>
+    :root { --bg:#f7f5f0; --card:#ffffff; --ink:#1c1917; --muted:#57534e; --border:#e7e5e4; --accent:#e04f2b; }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg:#0e1118; --card:#171c26; --ink:#f5f5f4; --muted:#a8a29e; --border:#272d3b; --accent:#f26b47; }
+    }
+    * { box-sizing: border-box; }
+    body { margin:0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif; background:var(--bg); color:var(--ink); line-height:1.65; }
+    .wrap { max-width: 760px; margin: 0 auto; padding: 40px 20px 64px; }
+    .card { background:var(--card); border:1px solid var(--border); border-radius:20px; padding:28px; margin-top:20px; }
+    h1 { margin:0 0 8px; font-size:28px; letter-spacing:-0.02em; }
+    h2 { margin:0 0 8px; font-size:19px; }
+    p { margin:0 0 12px; color:var(--muted); }
+    a { color:var(--accent); text-decoration:none; font-weight:600; }
+    a:hover { text-decoration:underline; }
+    .links { display:flex; flex-wrap:wrap; gap:14px; margin-top:12px; }
+    .pill { display:inline-block; padding:8px 14px; border-radius:12px; border:1px solid var(--border); background:var(--bg); }
+    footer { margin-top:32px; font-size:13px; color:var(--muted); }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <h1>Kdev Lab</h1>
+    <p>Independent mobile apps and offline-first puzzle &amp; board games crafted for Android.</p>
+
+    <section class="card">
+      <h2>Piptray: Puzzle &amp; Board Games</h2>
+      <p>Multi-game offline-first puzzle &amp; strategy hub featuring 9 handcrafted games — Block Drop, Crossword, Word Link, Bubble Shooter, Perfect Fit, Arrow Puzzle, Chess, Ludo, and Snakes &amp; Ladders.</p>
+      <div class="links">
+        <a class="pill" href="/piptray/privacy-policy">Privacy Policy</a>
+        <a class="pill" href="/piptray/terms">Terms of Service</a>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Other Apps</h2>
+      <p>Legal documents for other Kdev Lab applications are hosted at <a href="/privacy-policies/">Privacy Policies Archive</a>.</p>
+    </section>
+
+    <footer>
+      Contact: <a href="mailto:ak339444@gmail.com">ak339444@gmail.com</a> · Package ID: <code>com.kdev.lab.piptray</code>
+    </footer>
+  </main>
+</body>
+</html>

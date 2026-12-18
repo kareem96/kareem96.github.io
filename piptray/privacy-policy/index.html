@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Piptray</title>
+  <style>
+    :root { --bg:#f7f5f0; --card:#ffffff; --ink:#1c1917; --muted:#57534e; --border:#e7e5e4; --accent:#e04f2b; }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg:#0e1118; --card:#171c26; --ink:#f5f5f4; --muted:#a8a29e; --border:#272d3b; --accent:#f26b47; }
+    }
+    * { box-sizing: border-box; }
+    body { margin:0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif; background:var(--bg); color:var(--ink); line-height:1.7; }
+    .wrap { max-width: 800px; margin: 0 auto; padding: 36px 20px 72px; }
+    .card { background:var(--card); border:1px solid var(--border); border-radius:20px; padding:28px; }
+    h1 { margin:0 0 6px; font-size:28px; letter-spacing:-0.02em; }
+    h2 { margin:28px 0 10px; font-size:19px; }
+    p, li { color:var(--muted); }
+    ul { padding-left:20px; }
+    li { margin-bottom:6px; }
+    code { font-size:0.9em; padding:2px 6px; border-radius:6px; background:var(--bg); border:1px solid var(--border); color:var(--ink); }
+    a { color:var(--accent); text-decoration:none; font-weight:600; }
+    a:hover { text-decoration:underline; }
+    .meta { font-size:14px; color:var(--muted); margin-bottom:20px; }
+    .nav { margin-bottom:16px; font-size:14px; }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <div class="nav"><a href="/">← Kdev Lab</a> · <a href="/piptray/terms">Terms of Service</a></div>
+    <article class="card">
+      <h1>Privacy Policy — Piptray</h1>
+      <div class="meta">
+        <strong>Last updated:</strong> December 18, 2026<br />
+        <strong>App:</strong> Piptray: Puzzle &amp; Board Games (<code>com.kdev.lab.piptray</code>)<br />
+        <strong>Developer:</strong> Kdev Lab (<a href="mailto:ak339444@gmail.com">ak339444@gmail.com</a>)
+      </div>
+
+      <p>Piptray ("the App") is an offline-first multi-game puzzle and board game hub for Android featuring Block Drop, Crossword, Word Link, Bubble Shooter, Perfect Fit, Arrow Puzzle, Chess, Ludo, and Snakes &amp; Ladders. This Privacy Policy explains what data the App processes and how it is handled.</p>
+
+      <h2>1. Summary</h2>
+      <ul>
+        <li><strong>No account or sign-in required:</strong> Piptray does not ask for your name, email address, phone number, or password.</li>
+        <li><strong>Offline-first local storage:</strong> Your game progress, high scores, selected themes, and settings are stored locally on your device.</li>
+        <li><strong>Advertising &amp; consent:</strong> Free users see ads served by Google AdMob with Google UMP consent controls. Piptray Pro subscribers and lifetime owners see zero ads.</li>
+        <li><strong>Optional online &amp; nearby play:</strong> Online multiplayer (Chess, Ludo, Snakes &amp; Ladders) and optional approximate city/nearby discovery use minimal, privacy-preserving data.</li>
+      </ul>
+
+      <h2>2. Data Stored Locally on Your Device</h2>
+      <p>Piptray stores gameplay progress (levels, checkpoints, high scores, daily assist counters, selected board themes, language, audio/haptics preferences, and local purchase status cache) in private app storage (<code>SharedPreferences</code>). Downloaded on-demand game content packs (word dictionaries and optional HD audio packs) are stored in private app files.</p>
+      <p>If you have Android Auto Backup enabled on your device, Android may back up your lightweight game progress and preferences (<code>SharedPreferences</code>) to your personal Google Drive under Android's 25 MB backup quota. Large downloadable content packs are explicitly excluded from cloud backup.</p>
+
+      <h2>3. Advertising (Google AdMob &amp; UMP Consent)</h2>
+      <p>For non-Pro users, Piptray displays interstitial and opt-in rewarded ads provided by <strong>Google AdMob</strong> (Google LLC). To serve, cap, and measure ads, the Google Mobile Ads SDK may process device identifiers including the <strong>Android Advertising ID (<code>AD_ID</code>)</strong>, IP address, coarse diagnostics, and ad interaction events in accordance with <a href="https://policies.google.com/privacy" rel="noopener noreferrer">Google's Privacy Policy</a>.</p>
+      <p>In regions where required by law (including the EEA, UK, Switzerland, and applicable US states), Piptray uses Google's <strong>User Messaging Platform (UMP)</strong> to request your consent before initializing ads. You can review or change your ad consent at any time via <strong>Settings → Ad Privacy Options</strong> when applicable in your region, or reset/delete your Advertising ID in Android system settings.</p>
+      <p>Users who purchase <strong>Piptray Pro</strong> (Monthly, Annual, or Lifetime) receive an ad-free experience across all 9 games.</p>
+
+      <h2>4. In-App Purchases &amp; Subscriptions (Google Play Billing)</h2>
+      <p>Piptray offers optional <strong>Piptray Pro</strong> subscriptions (Monthly and Annual, including an eligible 7-Day Free Trial) and a Lifetime one-time unlock processed exclusively through <strong>Google Play Billing</strong>. We do not collect or store your payment card, bank, or billing address information. Purchase restoration and subscription status checks rely solely on your active Google Play Store account via the Google Play Billing Library.</p>
+
+      <h2>5. Optional Online Multiplayer &amp; Game Content Delivery</h2>
+      <p>When you download on-demand game content packs or play optional online modes (Chess, Ludo, Snakes &amp; Ladders), the App connects to our serverless infrastructure hosted on <strong>Cloudflare</strong> (Cloudflare Pages, Workers, Durable Objects, and D1):</p>
+      <ul>
+        <li><strong>On-demand packs:</strong> Static game dictionaries and audio packs are fetched over HTTPS without personal identifiers.</li>
+        <li><strong>Online matchmaking &amp; leaderboards:</strong> Uses a randomly generated anonymous client ID and an optional display handle you choose. Match results, room state, and leaderboard points are stored to operate matchmaking and prevent abuse.</li>
+        <li><strong>Anonymous hub ranking:</strong> When launching a game, the App may send an anonymous, rate-limited play count signal (game ID only, no personal data) to help order popular games in the hub.</li>
+      </ul>
+
+      <h2>6. Optional Approximate Location (Nearby Players)</h2>
+      <p>In optional online lobbies (Chess, Ludo, Snakes &amp; Ladders), you may choose to enable <strong>Nearby Players</strong>. Piptray requests only <code>ACCESS_COARSE_LOCATION</code> (never fine GPS location and never background location). Coordinates are rounded on your device to 2 decimal places (~1.1 km / ~0.7 miles) before leaving the device, used solely to show approximate city/region presence while you are active in the lobby, and are never permanently stored or sold. You can decline or revoke location permission at any time in Android settings.</p>
+
+      <h2>7. Children's Privacy</h2>
+      <p>Piptray is designed for a general audience and is not directed specifically to children under 13 (or the applicable age of digital consent in your country). We do not knowingly collect personal information from children. If you believe a child has provided personal data to us, please contact us so we can delete it.</p>
+
+      <h2>8. Data Retention &amp; Deletion</h2>
+      <p>Because Piptray has no user accounts, you can delete all locally stored data at any time by clearing the App's storage in Android Settings or uninstalling the App. To request deletion of an anonymous online leaderboard record associated with your display handle, contact us at <a href="mailto:ak339444@gmail.com">ak339444@gmail.com</a>.</p>
+
+      <h2>9. Changes to This Policy</h2>
+      <p>We may update this Privacy Policy as we add features or comply with platform requirements. The updated version will always be published at this URL with a revised "Last updated" date.</p>
+
+      <h2>10. Contact</h2>
+      <p>If you have questions about this Privacy Policy, please email <a href="mailto:ak339444@gmail.com">ak339444@gmail.com</a>.</p>
+    </article>
+  </main>
+</body>
+</html>
